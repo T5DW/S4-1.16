@@ -1,5 +1,11 @@
 # VG-CLIENT
 
+## CREDITS:
+S4-MOD Dev Team Purrplee,Lifix,Luara For provoding the client and doing lan lua and a whole bunch of other stuff without them opensourcing S4-MOD this client wouldve never came! Most of my code is from there client! 
+PipesCantCode For helping me with getting to Offine Menus
+Impro14 (Joel) Matched Player Fix and gave me some sigs!
+
+
 ## Automatic offline main menu
 
 After auth initialization completes successfully, the client automatically runs:
@@ -309,6 +315,8 @@ All 11 supplied signatures matched exactly once in the same dump. Function/data 
 ```sh
 python3 Tools/scan_party.py Vanguard_dump.exe --output party-scan.json
 ```
+
+
 
 ## Strict-global namespace correction
 
