@@ -2,6 +2,7 @@
 
 ## CREDITS:
 S4-MOD Dev Team Purrplee,Lifix,Luara For provoding the client and doing lan lua and a whole bunch of other stuff without them opensourcing S4-MOD this client wouldve never came! Most of my code is from there client! 
+There Repo: https://git.zeromods.xyz/ZeroMods/s4-mod/src/branch/main/src/client-s4 
 
 PipesCantCode For helping me with getting to Offine Menus
 
